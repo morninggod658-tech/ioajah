@@ -1,4 +1,3 @@
--- [AUDIT PATCH] Debug configuration
 _G.HYP_AUDIT_MODE = true
 _G.HYP_DEBUG_PREMIUM = true
 
